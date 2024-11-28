@@ -1,6 +1,6 @@
 # Welcome to the devops-world wiki!
 
-- [index](bpkg/bpkg/index)  - List of bpkg packages
+- [index](index) - List of bpkg packages
 
 # Hacking
 ```
